@@ -21,7 +21,6 @@
 | **free-llm-setup** | 一键把免费大模型（魔搭/OpenRouter 等）接进 WorkBuddy 当自定义模型 |
 | **gzh-autopilot** | 公众号自动驾驶：找选题、写稿、自动封面、存草稿箱一条龙 |
 | **job-brief-generator** | 每日招聘简报生成器：面向应届生的本地化求职情报，可定时发邮箱 |
-| **overseas-rental-ops** | 海外（欧洲为主）学生租房全流程作业包：抓取、谈判、防骗、落地 |
 | **stock-landmine-detector** | 个股排雷器：年报排雷 7 步法 + 一票否决信号，自动产出 HTML 报告 |
 | **wechat-draft-safe-publish** | 通用中文 JSON 防乱码：杜绝 GBK/UTF-8 不匹配导致的中文乱码 |
 
